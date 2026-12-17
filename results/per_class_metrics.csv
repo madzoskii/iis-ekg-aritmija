@@ -1,0 +1,21 @@
+Model,Class,Precision,Recall,F1,Support
+Logistic Regression,N,96.87,93.72,95.27,44218
+Logistic Regression,S,25.75,27.23,26.47,1836
+Logistic Regression,V,82.52,91.08,86.59,3219
+Logistic Regression,F,0.36,1.29,0.56,388
+Random Forest,N,95.42,98.36,96.87,44218
+Random Forest,S,28.71,13.18,18.07,1836
+Random Forest,V,92.75,90.15,91.43,3219
+Random Forest,F,76.36,21.65,33.73,388
+HistGradientBoosting,N,96.07,96.34,96.2,44218
+HistGradientBoosting,S,19.11,17.76,18.41,1836
+HistGradientBoosting,V,89.12,91.64,90.37,3219
+HistGradientBoosting,F,34.97,27.58,30.84,388
+1D-CNN (Morphology),N,93.9,85.51,89.51,44218
+1D-CNN (Morphology),S,2.14,2.78,2.42,1836
+1D-CNN (Morphology),V,38.11,83.04,52.25,3219
+1D-CNN (Morphology),F,0.0,0.0,0.0,388
+1D-CNN + RR Fusion,N,96.6,92.98,94.75,44218
+1D-CNN + RR Fusion,S,19.5,12.69,15.37,1836
+1D-CNN + RR Fusion,V,68.89,90.8,78.34,3219
+1D-CNN + RR Fusion,F,0.0,0.0,0.0,388

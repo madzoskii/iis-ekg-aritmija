@@ -1,0 +1,14 @@
+# Raw and cached binary datasets (reproducible via src/download_data.py and src/preprocessing.py)
+data/raw/
+data/processed/*.npz
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+*.pt
+*.pth
+.DS_Store
+Thumbs.db

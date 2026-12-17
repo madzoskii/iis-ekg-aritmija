@@ -1,0 +1,22 @@
+{
+  "DS1": {
+    "total_beats": 50969,
+    "num_records": 22,
+    "class_counts": {
+      "N": 45824,
+      "S": 943,
+      "V": 3788,
+      "F": 414
+    }
+  },
+  "DS2": {
+    "total_beats": 49661,
+    "num_records": 22,
+    "class_counts": {
+      "N": 44218,
+      "S": 1836,
+      "V": 3219,
+      "F": 388
+    }
+  }
+}
